@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+<rect width="1000" height="700" fill="#d9d8d1"/><rect x="0" y="0" width="1000" height="470" fill="#eeede8"/><rect x="70" y="55" width="330" height="300" fill="#c1cbc6"/><rect x="90" y="75" width="290" height="260" fill="#dbe2dc"/><path d="M90 280L220 150L380 285V335H90Z" fill="#a8bbb0"/>
+<rect y="470" width="1000" height="230" fill="#a9947d"/><rect x="220" y="270" width="520" height="290" rx="10" fill="#25292a"/><rect x="240" y="290" width="480" height="250" fill="#cbd4cf"/><path d="M240 470L410 340L520 430L610 360L720 445V540H240Z" fill="#8da39a"/>
+<rect x="455" y="560" width="50" height="50" fill="#515454"/><rect x="380" y="610" width="200" height="14" rx="7" fill="#4c5050"/><rect x="130" y="585" width="740" height="20" rx="7" fill="#6d5c4c"/><path d="M165 605V690M830 605V690" stroke="#6d5c4c" stroke-width="20"/>
+<rect x="780" y="360" width="105" height="220" fill="#9b8a75"/><path d="M832 360V230M832 280C760 260 760 205 795 185C850 205 860 245 832 280M832 320C890 280 940 315 930 360C875 390 845 360 832 320" fill="#829487"/>
+</svg>
